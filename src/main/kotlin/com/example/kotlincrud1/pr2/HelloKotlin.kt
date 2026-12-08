@@ -8,4 +8,9 @@ class HelloKotlin {
     fun sayHi() : String {
         return "Hey.. How are you ?";
     }
+
+    fun sayNamaste() : String {
+        return "Namaste India";
+    }
+    
 }
